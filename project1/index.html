@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DropDash Appreciation Week - Exclusive Rewards for Dashers</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+</head>
+<body>
+<header id="hdr">
+  <div class="container nav">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span class="logo-text">Drop Dash</span>
+    </div>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#how">How</a></li>
+        <li><a href="#rewards">Rewards</a></li>
+        <li><a href="#upload">Upload</a></li>
+        <li><a href="#why">Why</a></li>
+        <li><a href="#testimonials">What Dashers Say</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <div class="mega-title">DropDash<br />Appreciation<br />Week</div>
+      <h1>Exclusive Rewards Program for Dashers</h1>
+      <p class="tagline">Fueling your hustle with real recognition</p>
+      <p class="sub">
+        Complete more orders across the <b>State of New York</b> and unlock tiered bonuses — fast, transparent payout.
+      </p>
+      <div class="cta">
+        <a class="btn secondary" href="#rewards">New York Only</a>
+      </div>
+    </div>
+
+    <!-- Two hero images side-by-side -->
+    <div class="hero-images">
+      <figure class="card-img">
+        <img id="heroPhone" src="./images/image1.png" alt="Program preview: phone" />
+      </figure>
+      <figure class="card-img">
+        <img id="heroMoney" src="HERO_MONEY_IMG_URL" alt="Bonus preview: money" />
+      </figure>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section id="how" class="card">
+    <h2>How it Works</h2>
+    <div class="steps">
+      <div class="step"><span class="badge">Step 1</span><b>Verify Eligibility</b><br />You’re a verified Dasher.</div>
+      <div class="step"><span class="badge">Step 2</span><b>Upload FastPay Screenshot</b><br />We use it to place you in a tier.</div>
+      <div class="step"><span class="badge">Step 3</span><b>Get Paid</b><br />Bonuses issued once verified.</div>
+    </div>
+  </section>
+
+  <!-- REWARDS -->
+  <section id="rewards" class="card">
+    <h2>Rewards</h2>
+    <div class="rewards">
+      <div class="reward"><b>$50</b>FastPay $200–$300</div>
+      <div class="reward"><b>$75</b>FastPay $301–$400</div>
+      <div class="reward"><b>$100</b>FastPay $401–$500</div>
+      <div class="reward"><b>$150</b>FastPay $500+</div>
+    </div>
+  </section>
+
+  <!-- UPLOAD -->
+  <section id="upload" class="card">
+    <h2>Upload Screenshot</h2>
+    <div class="uploadgrid">
+      <div>
+        <p class="sub">Upload a clear screenshot of your FastPay balance.</p>
+        <form id="uploadForm" enctype="multipart/form-data">
+          <input type="file" name="screenshot" accept="image/*" required />
+          <button class="btn" type="submit">Upload</button>
+        </form>
+        <div class="why">
+          <h3>Why do we ask?</h3>
+          <p>We group you into the correct bonus tier based on your current balance.</p>
+          <h4>Privacy</h4>
+          <p>This demo is visual-only. Don’t upload real personal info here.</p>
+        </div>
+      </div>
+      <figure class="upload-image card-img">
+        <img id="uploadImg" src="UPLOAD_EXAMPLE_IMG_URL" alt="Upload example" />
+      </figure>
+    </div>
+  </section>
+
+  <!-- WHY THIS PROGRAM -->
+  <section id="why" class="card why-grid">
+    <div>
+      <h2>Why this program</h2>
+      <p>We want dashers across the <b>State of New York</b> to feel rewarded and stay focused on <b>Drop Dash</b>. Instead of complicated promo rules, we use your <b>FastPay balance</b> as a simple snapshot of recent activity. That balance maps to a bonus tier—so the more you deliver, the higher your tier and the bigger your bonus. After you upload a screenshot, we verify it and send your bonus quickly.</p>
+      <ul class="bullets">
+        <li><b>Simple:</b> your balance = your tier</li>
+        <li><b>Fair:</b> higher effort earns a higher bonus</li>
+        <li><b>Statewide:</b> designed to support strong coverage across New York communities—big cities, suburbs, and upstate routes</li>
+        <li><b>Fast:</b> payout triggered right after verification</li>
+      </ul>
+      <h3>Goal</h3>
+      <p>Help New York State dashers earn more with a clear, predictable path to bonuses—so you can plan your week, stack rewards confidently, and feel recognized for real work.</p>
+      <h3>Reason</h3>
+      <p>Drivers in New York have many delivery apps competing for their time. This program offers a <b>straightforward earning boost</b> and faster payouts to <b>reduce app-switching</b> and keep you rolling with Drop Dash—not drifting to competitors like <b>Uber Eats, Grubhub, or Postmates</b>. By rewarding consistent activity here, we keep orders moving, delivery times sharp, and your weekly earnings competitive.</p>
+    </div>
+    <figure class="why-image card-img">
+      <img id="whyImg" src="WHY_SECTION_IMG_URL" alt="Why this program" />
+    </figure>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="card">
+    <h2>What Dashers Say</h2>
+    <div class="testimonials">
+      <article class="t">
+        <img id="t1" src="TESTIMONIAL_1_IMG_URL" alt="Dasher testimonial 1" />
+        <div>
+          <p>“Being recognized during Appreciation Week is such an honor!”</p>
+          <div class="name">— Alex R.</div>
+        </div>
+      </article>
+      <article class="t">
+        <img id="t2" src="TESTIMONIAL_2_IMG_URL" alt="Dasher testimonial 2" />
+        <div>
+          <p>“I can’t believe how easy it was to claim my reward!”</p>
+          <div class="name">— Jamie L.</div>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<!-- Countdown -->
+<div id="countdown" aria-live="polite">Ends in —</div>
+
+<footer>
+  <div class="inner">© 2025 DropDash — Demo page</div>
+</footer>
+</body>
+</html>>
